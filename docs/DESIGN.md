@@ -285,6 +285,22 @@ houses, not fuller ones: a house holds five people on the map as in a battle.
 
 **An empty land beside every chief town** (the owner's word, 21 November 2026). Every people, the player's and each rival's alike, begins with one empty land beside its chief town, so a young people has somewhere to send its first settlers. Leaving it to the player alone cost the player about one win in four (56% of campaigns to 43%), all of them to the rivals, so it is given to all.
 
+**The Wonder is a gift, not a win** (the owner's word, 18 November 2026, confirmed 28 November 2026; so far in the Unity remake only, `Assets/Sim/Wonder.cs`). A Wonder that stands wins nothing. While it stands it gives the people who raised it one lasting gift, which differs by nation: steadier people (Rome, the Mongols, Japan, the Norse), faith and healing (the Franks, Babylon, the Arameans), trade and gold (Persia, Greece, the Abbasids), or growth and health (China, Egypt, England). A second Wonder adds nothing to the first. The old clock, under which a Wonder that stands five minutes wins and every rival marches on it first, is kept only to check the remake against this game.
+
+**Five ages** (the owner's word, 28 November 2026: "Put all the ages in"; so far in the Unity remake only). The ages are the Stone, Bronze and Iron Ages, the Middle Ages and the Gunpowder Age. The Middle Ages bring pikemen, crossbowmen and knights, each people's own soldiers of the age, and the Wonder. The Gunpowder Age brings musketeers, grenadiers, hussars, the Bombard, the Organ Gun, the Ashigaru and the Frigate. Age still belongs to the nation and advances only on the map. The computer player goes through all five. The War Bear is left out as too fanciful.
+
+**A nation looks like itself in every age** (the owner's word, 28 November 2026). In the Stone Age every people's town is a Stone Age town, built alike, whatever nation it will become. From the Bronze Age on each nation builds in its own way, with its own look for each age, and a town's standing buildings are drawn anew when its nation moves on.
+
+**A family flies its nation's colour** (the owner's word, 28 November 2026). The standard by a house's door is in its nation's colour, and below it on the same pole hangs a smaller one in the family's own dye.
+
+**Of the era** (the owner's word, 28 November 2026: "things need to be era accurate"). Whatever is drawn in a town belongs to its age and people. There are no barrels or nailed crates before their time: a Stone Age household keeps coarse pots and dries hides, and a later one keeps clay jars, baskets and sacks.
+
+**Only realistic figures** (the owner's word, 22 November 2026: "I don't want any cartoony models, only the realistic ones"). People and leaders are drawn only by realistic figures; a cartoonish one is not drawn and a realistic one stands in for it. People stand at a true size beside their buildings, so that they would fit through the doors (27 November 2026).
+
+**A front screen** (the owner's word, 28 November 2026). The game opens on a living town of the Iron Age seen slowly from the air, with a menu down one side: Continue, New Campaign, Missions, Skirmish, Load, Settings, Credits, Quit. Settings cover the picture, sound, camera, keys and the interface's size. Esc in play opens a pause menu that stops a battle. Music is to come from the owner.
+
+**The picture at the screen's own size** (the owner's word, 26 November 2026: "Native should be the default desktop setting. Lower resolutions should be optional, not forced"). The game draws at the screen's own resolution by default. A smaller picture brought up by upscaling is the player's choice.
+
 ## The order of building
 
 Each step is to be playable by itself.
